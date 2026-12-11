@@ -25,28 +25,20 @@
   .slide.aktiv{opacity:1;transform:scale(1)}
   .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,25,15,.15) 0%,rgba(30,25,15,.05) 45%,rgba(30,25,15,.45) 100%);pointer-events:none}
 
-  .karte{position:relative;z-index:2;background:rgba(246,242,233,.93);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:4px;padding:clamp(1.5rem,3vw,2.25rem) clamp(1.5rem,4vw,3rem);max-width:500px;width:100%;text-align:center;box-shadow:0 24px 60px -20px rgba(20,15,5,.45);animation:auf 1.1s .2s cubic-bezier(.2,.7,.2,1) both}
-  .karte img{width:min(250px,70%);height:auto;display:block;margin:0 auto 1.2rem}
-  .stempel{display:inline-block;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gruen);border:1px solid currentColor;border-radius:99px;padding:.35em 1em;margin-bottom:1rem}
-  .karte h1{font-size:clamp(1.45rem,3.4vw,1.9rem);font-weight:normal;color:var(--braun);line-height:1.25;margin-bottom:.7rem}
-  .karte p{font-size:1.05rem;color:#4a4232}
+  .karte{position:relative;z-index:2;background:rgba(246,242,233,.5);backdrop-filter:blur(16px) brightness(1.35) saturate(1.1);-webkit-backdrop-filter:blur(16px) brightness(1.35) saturate(1.1);border-radius:4px;padding:clamp(1.5rem,3vw,2.25rem) clamp(1.5rem,4vw,3rem);max-width:500px;width:100%;text-align:center;box-shadow:0 24px 60px -20px rgba(20,15,5,.45);animation:auf 1.1s .2s cubic-bezier(.2,.7,.2,1) both}
+  .karte img{width:min(250px,70%);height:auto;display:block;margin:0 auto 1.2rem;filter:drop-shadow(0 0 1px rgba(255,255,255,.9)) drop-shadow(0 0 10px rgba(255,255,255,.85))}
+  .stempel{display:inline-block;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--braun);border:1px solid currentColor;border-radius:99px;background:rgba(255,255,255,.35);padding:.35em 1em;margin-bottom:1rem}
+  .karte h1{font-size:clamp(1.45rem,3.4vw,1.9rem);font-weight:normal;color:#4a3e2a;line-height:1.25;margin-bottom:.7rem}
+  .karte p{font-size:1.05rem;color:#3a3326}
 
   .punkte{position:absolute;z-index:3;bottom:4.5vh;left:50%;transform:translateX(-50%);display:flex;gap:.6rem}
   .punkte button{width:10px;height:10px;border-radius:50%;border:1.5px solid #fff;background:transparent;cursor:pointer;padding:0;transition:background .3s}
   .punkte button[aria-current="true"]{background:#fff}
 
-  /* Baustelle */
-  .baustelle{max-width:1080px;margin:0 auto;padding:clamp(3.5rem,9vw,7rem) 1.25rem;display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
-  .baustelle figure{border-radius:4px;overflow:hidden;box-shadow:0 18px 40px -22px rgba(20,15,5,.5)}
-  .baustelle img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
-  .baustelle h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:normal;color:var(--braun);line-height:1.25;margin-bottom:1rem}
-  .baustelle p{margin-bottom:1rem}
-  .linie{width:56px;height:2px;background:var(--gruen);margin-bottom:1.4rem}
 
   footer{text-align:center;padding:2rem 1.25rem 2.5rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85rem;color:#7a7060;border-top:1px solid #e3dccb}
 
   @keyframes auf{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-  @media (max-width:760px){.baustelle{grid-template-columns:1fr}}
   @media (prefers-reduced-motion:reduce){.slide{transition:opacity .01s;transform:none!important}.karte{animation:none}}
 </style>
 </head>
@@ -73,15 +65,6 @@
   </div>
 </header>
 
-<main class="baustelle">
-  <figure><img src="img/baustelle.jpg" alt="Baustelle am Pferdehof Bär neben der Reithalle" loading="lazy" width="1400" height="1050"></figure>
-  <div>
-    <div class="linie"></div>
-    <h2>Nicht nur online wird gebaut.</h2>
-    <p>Auch bei uns am Hof tut sich einiges. Während draußen die Bagger arbeiten, entsteht hier unsere neue Website.</p>
-    <p>Schauen Sie bald wieder vorbei.</p>
-  </div>
-</main>
 
 <footer>Pferdehof Bär · Lindach</footer>
 
